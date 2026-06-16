@@ -1,0 +1,15 @@
+# Streamlit theme - professional dark "MLOps dashboard" look.
+[theme]
+base = "dark"
+primaryColor = "#F59E0B"            # amber/orange accent
+backgroundColor = "#0D1117"         # main background
+secondaryBackgroundColor = "#161B22" # cards / sidebar
+textColor = "#E6EDF3"
+font = "sans serif"
+
+[server]
+headless = true
+runOnSave = true
+
+[browser]
+gatherUsageStats = false

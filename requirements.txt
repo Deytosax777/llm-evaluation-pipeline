@@ -1,0 +1,50 @@
+# ============================================================================
+# LLM Evaluation Pipeline - Python dependencies
+# Tested with Python 3.11+
+# ============================================================================
+
+# --- Core / config ---
+python-dotenv>=1.0.0
+numpy>=1.26.0
+pandas>=2.1.0
+
+# --- LangChain (pinned to the 0.3 generation on purpose) ---
+# RAGAS 0.2.x is NOT yet compatible with the langchain 1.x / langchain-community
+# 0.4.x line (it imports paths removed there). Keep the whole stack on 0.3.x.
+langchain>=0.3,<0.4
+langchain-core>=0.3,<0.4
+langchain-community>=0.3,<0.4
+langchain-groq>=0.2,<0.3
+langchain-google-genai>=2,<3
+
+# --- Provider SDKs ---
+# The raw groq + google SDKs are pulled in automatically by langchain-groq and
+# langchain-google-genai, so they are intentionally NOT pinned here. In
+# particular, pinning google-generativeai conflicts with langchain-google-genai's
+# own google-ai-generativelanguage version. The project code uses only the
+# langchain_* wrappers, never these SDKs directly.
+groq
+
+# --- RAGAS evaluation metrics (faithfulness, answer relevancy, context precision)
+# Pinned to the 0.2.x line; the metric class API changed between minor versions.
+ragas>=0.2.0,<0.3.0
+
+# --- Datasets (HuggingFace loader for optional external QA sets) ---
+datasets>=3.0.0
+
+# --- Visualization & dashboard ---
+plotly>=5.20.0
+streamlit>=1.36.0
+
+# --- Persistence ---
+SQLAlchemy>=2.0.0
+
+# --- Reporting ---
+reportlab>=4.1.0
+
+# ----------------------------------------------------------------------------
+# OPTIONAL: offline embeddings for RAGAS / consistency (heavy, pulls in torch).
+# By default the pipeline uses Google Generative AI embeddings (no torch needed).
+# Uncomment if you prefer local HuggingFace embeddings instead:
+# sentence-transformers>=3.0.0
+# langchain-huggingface>=0.1.0

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "gen001",
+    "question": "¿Cuál es la capital de Francia?",
+    "context": "Francia es un país de Europa occidental. Su capital y ciudad más poblada es París, situada a orillas del río Sena.",
+    "expected_answer": "La capital de Francia es París, su ciudad más poblada, ubicada junto al río Sena.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen002",
+    "question": "¿Quién pintó la Mona Lisa?",
+    "context": "La Mona Lisa, también conocida como La Gioconda, es un retrato pintado por el artista italiano del Renacimiento Leonardo da Vinci a comienzos del siglo XVI. Se exhibe en el Museo del Louvre.",
+    "expected_answer": "La Mona Lisa fue pintada por Leonardo da Vinci, artista del Renacimiento italiano, y se exhibe en el Louvre.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen003",
+    "question": "¿Cuál es el planeta más grande del sistema solar?",
+    "context": "El sistema solar tiene ocho planetas. Júpiter es el más grande de todos, un gigante gaseoso con una masa mayor que la de todos los demás planetas juntos.",
+    "expected_answer": "Júpiter es el planeta más grande del sistema solar; es un gigante gaseoso más masivo que el resto de planetas combinados.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen004",
+    "question": "¿Cuál es el río más largo del mundo?",
+    "context": "El río Nilo, en África, y el río Amazonas, en Sudamérica, compiten por el título de río más largo. Mediciones tradicionales atribuyen al Nilo unos 6.650 km, considerándolo el más largo.",
+    "expected_answer": "Según las mediciones tradicionales, el Nilo es el río más largo del mundo, con cerca de 6.650 km, aunque el Amazonas le disputa el título.",
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "id": "gen005",
+    "question": "¿Cuántos continentes hay en la Tierra?",
+    "context": "El modelo más común divide la Tierra en siete continentes: África, América del Norte, América del Sur, Antártida, Asia, Europa y Oceanía.",
+    "expected_answer": "Según el modelo más común existen siete continentes: África, América del Norte, América del Sur, Antártida, Asia, Europa y Oceanía.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen006",
+    "question": "¿Quién escribió la novela Don Quijote de la Mancha?",
+    "context": "Don Quijote de la Mancha es una novela escrita por Miguel de Cervantes Saavedra. Su primera parte se publicó en 1605 y es considerada una de las obras cumbre de la literatura universal.",
+    "expected_answer": "Don Quijote de la Mancha fue escrita por Miguel de Cervantes, cuya primera parte se publicó en 1605.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen007",
+    "question": "¿Qué elemento químico tiene el símbolo 'O'?",
+    "context": "En la tabla periódica, el símbolo 'O' corresponde al oxígeno, un elemento esencial para la respiración de la mayoría de los seres vivos y con número atómico 8.",
+    "expected_answer": "El símbolo 'O' corresponde al oxígeno, elemento de número atómico 8 esencial para la respiración.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen008",
+    "question": "¿En qué año llegó el ser humano a la Luna por primera vez?",
+    "context": "La misión Apolo 11 de la NASA logró el primer alunizaje tripulado el 20 de julio de 1969, cuando Neil Armstrong y Buzz Aldrin caminaron sobre la superficie lunar.",
+    "expected_answer": "El ser humano llegó a la Luna por primera vez en 1969, durante la misión Apolo 11 de la NASA.",
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "id": "gen009",
+    "question": "¿Cuál es el océano más grande del mundo?",
+    "context": "El océano Pacífico es el mayor y más profundo de los océanos de la Tierra, cubriendo aproximadamente un tercio de la superficie del planeta.",
+    "expected_answer": "El océano Pacífico es el más grande del mundo y cubre cerca de un tercio de la superficie terrestre.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen010",
+    "question": "¿Cuál es la lengua materna más hablada del mundo?",
+    "context": "Por número de hablantes nativos, el chino mandarín es la lengua materna más hablada del planeta, con más de 900 millones de hablantes nativos.",
+    "expected_answer": "El chino mandarín es la lengua materna más hablada del mundo, con más de 900 millones de hablantes nativos.",
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "id": "gen011",
+    "question": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+    "context": "El monte Everest, situado en la cordillera del Himalaya entre Nepal y el Tíbet, es la montaña más alta sobre el nivel del mar, con una altitud de unos 8.849 metros.",
+    "expected_answer": "El monte Everest es la montaña más alta sobre el nivel del mar, con unos 8.849 metros, en el Himalaya.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen012",
+    "question": "¿Quién formuló la teoría de la relatividad?",
+    "context": "El físico Albert Einstein formuló la teoría de la relatividad especial en 1905 y la teoría de la relatividad general en 1915, transformando la comprensión del espacio, el tiempo y la gravedad.",
+    "expected_answer": "Albert Einstein formuló la teoría de la relatividad, la especial en 1905 y la general en 1915.",
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "id": "gen013",
+    "question": "¿Cuál es la moneda oficial de Japón?",
+    "context": "La moneda oficial de Japón es el yen, cuyo símbolo es ¥. Es una de las monedas más negociadas en los mercados de divisas del mundo.",
+    "expected_answer": "La moneda oficial de Japón es el yen (¥), una de las más negociadas del mundo.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen014",
+    "question": "¿Cuántos huesos tiene el cuerpo de un ser humano adulto?",
+    "context": "El esqueleto de un ser humano adulto está formado normalmente por 206 huesos. Los bebés nacen con más huesos, que se fusionan durante el crecimiento.",
+    "expected_answer": "El cuerpo de un ser humano adulto tiene normalmente 206 huesos, ya que varios se fusionan durante el crecimiento.",
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "id": "gen015",
+    "question": "¿Cuál es la capital de Australia?",
+    "context": "Aunque Sídney y Melbourne son las ciudades más grandes de Australia, su capital es Canberra, una ciudad planificada elegida como sede del gobierno en 1908.",
+    "expected_answer": "La capital de Australia es Canberra, no Sídney ni Melbourne; fue elegida como sede del gobierno en 1908.",
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "id": "gen016",
+    "question": "¿Qué gas absorben principalmente las plantas durante la fotosíntesis?",
+    "context": "Durante la fotosíntesis, las plantas absorben dióxido de carbono (CO2) del aire y liberan oxígeno, utilizando la energía de la luz solar para producir glucosa.",
+    "expected_answer": "Durante la fotosíntesis las plantas absorben principalmente dióxido de carbono (CO2) y liberan oxígeno.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen017",
+    "question": "¿Cuál es la velocidad aproximada de la luz en el vacío?",
+    "context": "La velocidad de la luz en el vacío es una constante física fundamental de aproximadamente 299.792 kilómetros por segundo, redondeada con frecuencia a 300.000 km/s.",
+    "expected_answer": "La luz viaja en el vacío a unos 299.792 km/s, comúnmente redondeados a 300.000 km/s.",
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "id": "gen018",
+    "question": "¿Quién escribió la obra de teatro Romeo y Julieta?",
+    "context": "Romeo y Julieta es una tragedia escrita por el dramaturgo inglés William Shakespeare alrededor de 1595, sobre el amor trágico entre dos jóvenes de familias enfrentadas.",
+    "expected_answer": "Romeo y Julieta fue escrita por William Shakespeare alrededor de 1595.",
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gen019",
+    "question": "¿Cuál es el país más poblado del mundo en la actualidad?",
+    "context": "Según estimaciones de la ONU, India se convirtió en 2023 en el país más poblado del mundo, superando a China, con más de 1.400 millones de habitantes.",
+    "expected_answer": "India es actualmente el país más poblado del mundo, habiendo superado a China en 2023 con más de 1.400 millones de habitantes.",
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "id": "gen020",
+    "question": "¿Qué órgano del cuerpo humano se encarga de bombear la sangre?",
+    "context": "El corazón es un órgano muscular del sistema circulatorio que bombea la sangre a través de los vasos sanguíneos mediante contracciones rítmicas, distribuyendo oxígeno y nutrientes.",
+    "expected_answer": "El corazón es el órgano encargado de bombear la sangre por todo el cuerpo mediante contracciones rítmicas.",
+    "category": "general",
+    "difficulty": "easy"
+  }
+]

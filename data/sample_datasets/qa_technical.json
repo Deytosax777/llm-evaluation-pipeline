@@ -1,0 +1,162 @@
+[
+  {
+    "id": "tec001",
+    "question": "¿Qué es la arquitectura Transformer en inteligencia artificial?",
+    "context": "El Transformer es una arquitectura de red neuronal introducida en 2017 en el artículo 'Attention Is All You Need'. Se basa en mecanismos de auto-atención que permiten procesar todos los elementos de una secuencia en paralelo, a diferencia de las redes recurrentes. Es la base de modelos como GPT y BERT.",
+    "expected_answer": "El Transformer es una arquitectura de red neuronal de 2017 basada en mecanismos de auto-atención que procesan las secuencias en paralelo, y es la base de modelos como GPT y BERT.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec002",
+    "question": "¿Qué es el mecanismo de atención (attention) en los modelos de lenguaje?",
+    "context": "El mecanismo de atención permite que un modelo pondere la importancia relativa de distintas partes de la entrada al generar cada elemento de salida. La auto-atención calcula relaciones entre todos los tokens de una secuencia, capturando dependencias a larga distancia.",
+    "expected_answer": "La atención permite al modelo ponderar qué partes de la entrada son más relevantes para cada salida, capturando dependencias a larga distancia entre tokens.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec003",
+    "question": "¿Qué es un token en el contexto de los modelos de lenguaje?",
+    "context": "Un token es la unidad básica de texto que procesa un modelo de lenguaje. Puede ser una palabra, parte de una palabra (subpalabra) o un carácter. El texto se divide en tokens mediante un tokenizador antes de ser procesado.",
+    "expected_answer": "Un token es la unidad mínima de texto que procesa un modelo, que puede ser una palabra, subpalabra o carácter generada por un tokenizador.",
+    "category": "technical",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tec004",
+    "question": "¿Qué es el fine-tuning de un modelo de lenguaje?",
+    "context": "El fine-tuning o ajuste fino consiste en tomar un modelo preentrenado y continuar su entrenamiento con un conjunto de datos específico de una tarea o dominio, adaptando sus pesos para mejorar el rendimiento en ese caso de uso concreto.",
+    "expected_answer": "El fine-tuning consiste en reentrenar un modelo preentrenado con datos específicos de una tarea o dominio para adaptar sus pesos y mejorar su rendimiento en ese caso de uso.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec005",
+    "question": "¿Qué es la generación aumentada por recuperación (RAG)?",
+    "context": "RAG (Retrieval-Augmented Generation) es una técnica que combina un modelo de lenguaje con un sistema de recuperación de información. Antes de generar la respuesta, el sistema recupera documentos relevantes de una base de conocimiento y los proporciona como contexto al modelo, reduciendo alucinaciones.",
+    "expected_answer": "RAG combina un modelo de lenguaje con un recuperador que aporta documentos relevantes como contexto antes de generar la respuesta, lo que reduce las alucinaciones.",
+    "category": "technical",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tec006",
+    "question": "¿Qué es el sobreajuste (overfitting) en aprendizaje automático?",
+    "context": "El sobreajuste ocurre cuando un modelo aprende demasiado bien los datos de entrenamiento, incluido su ruido, y pierde capacidad de generalizar a datos nuevos. Se manifiesta como un buen rendimiento en entrenamiento pero pobre en validación.",
+    "expected_answer": "El sobreajuste ocurre cuando un modelo memoriza los datos de entrenamiento, incluido el ruido, y generaliza mal a datos nuevos, con buen desempeño en entrenamiento pero malo en validación.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec007",
+    "question": "¿Qué es el descenso de gradiente (gradient descent)?",
+    "context": "El descenso de gradiente es un algoritmo de optimización que ajusta iterativamente los parámetros de un modelo en la dirección opuesta al gradiente de la función de pérdida, con el objetivo de minimizar dicho error.",
+    "expected_answer": "El descenso de gradiente es un algoritmo de optimización que actualiza los parámetros del modelo en sentido contrario al gradiente de la función de pérdida para minimizar el error.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec008",
+    "question": "¿Qué es una red neuronal artificial?",
+    "context": "Una red neuronal artificial es un modelo computacional inspirado en el cerebro, formado por capas de unidades llamadas neuronas conectadas entre sí. Cada conexión tiene un peso que se ajusta durante el entrenamiento para aprender patrones de los datos.",
+    "expected_answer": "Una red neuronal artificial es un modelo formado por capas de neuronas conectadas con pesos ajustables que se entrenan para aprender patrones a partir de los datos.",
+    "category": "technical",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tec009",
+    "question": "¿Cuál es la diferencia entre aprendizaje supervisado y no supervisado?",
+    "context": "En el aprendizaje supervisado el modelo se entrena con datos etiquetados, aprendiendo a predecir la etiqueta correcta. En el aprendizaje no supervisado los datos no tienen etiquetas y el modelo busca estructuras o patrones, como agrupamientos (clustering).",
+    "expected_answer": "El aprendizaje supervisado usa datos etiquetados para predecir salidas conocidas, mientras que el no supervisado trabaja con datos sin etiquetas para descubrir patrones o agrupamientos.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec010",
+    "question": "¿Qué es un embedding en procesamiento de lenguaje natural?",
+    "context": "Un embedding es una representación vectorial densa de un texto, palabra o token en un espacio de muchas dimensiones, donde elementos con significados similares quedan cerca entre sí. Permite que los modelos midan similitud semántica.",
+    "expected_answer": "Un embedding es una representación vectorial densa de un texto en un espacio multidimensional donde los significados similares quedan cercanos, lo que permite medir similitud semántica.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec011",
+    "question": "¿Qué es la ingeniería de prompts (prompt engineering)?",
+    "context": "La ingeniería de prompts es la práctica de diseñar y refinar las instrucciones que se dan a un modelo de lenguaje para obtener respuestas más precisas y útiles. Incluye técnicas como dar ejemplos (few-shot), asignar un rol o pedir formatos de salida específicos.",
+    "expected_answer": "La ingeniería de prompts es el diseño y refinamiento de las instrucciones dadas a un modelo para obtener mejores respuestas, mediante técnicas como few-shot, asignación de rol o formatos de salida específicos.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec012",
+    "question": "¿Qué es una alucinación (hallucination) en un modelo de lenguaje?",
+    "context": "Una alucinación ocurre cuando un modelo de lenguaje genera información que suena plausible pero es incorrecta o inventada, sin respaldo en los datos o el contexto proporcionado. Es uno de los principales retos de fiabilidad de los LLM.",
+    "expected_answer": "Una alucinación es cuando un modelo genera información plausible pero falsa o inventada, sin respaldo en el contexto, y es un reto clave de fiabilidad de los LLM.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec013",
+    "question": "¿Qué controla el parámetro 'temperature' al generar texto con un LLM?",
+    "context": "El parámetro de temperatura controla la aleatoriedad de la generación de un modelo de lenguaje. Valores bajos (cercanos a 0) producen respuestas más deterministas y predecibles, mientras que valores altos aumentan la diversidad y la creatividad.",
+    "expected_answer": "La temperatura controla la aleatoriedad de la generación: valores bajos dan respuestas más deterministas y valores altos las hacen más diversas y creativas.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec014",
+    "question": "¿Qué es la retropropagación (backpropagation)?",
+    "context": "La retropropagación es el algoritmo que calcula los gradientes de la función de pérdida respecto a los pesos de una red neuronal, propagando el error desde la salida hacia las capas anteriores mediante la regla de la cadena, para poder actualizar los pesos.",
+    "expected_answer": "La retropropagación calcula los gradientes del error respecto a los pesos propagándolo desde la salida hacia atrás con la regla de la cadena, permitiendo actualizar los pesos de la red.",
+    "category": "technical",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tec015",
+    "question": "¿Qué es una función de pérdida (loss function) en aprendizaje automático?",
+    "context": "Una función de pérdida mide la diferencia entre las predicciones de un modelo y los valores reales esperados. El entrenamiento busca minimizar esta función; ejemplos comunes son el error cuadrático medio y la entropía cruzada.",
+    "expected_answer": "Una función de pérdida cuantifica el error entre las predicciones del modelo y los valores reales, y el entrenamiento busca minimizarla; ejemplos son el error cuadrático medio y la entropía cruzada.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec016",
+    "question": "¿Qué es el aprendizaje por transferencia (transfer learning)?",
+    "context": "El aprendizaje por transferencia consiste en reutilizar el conocimiento de un modelo entrenado en una tarea o dominio para resolver otra tarea relacionada, lo que reduce la cantidad de datos y cómputo necesarios respecto a entrenar desde cero.",
+    "expected_answer": "El aprendizaje por transferencia reutiliza el conocimiento de un modelo entrenado en una tarea para abordar otra relacionada, reduciendo los datos y el cómputo necesarios frente a entrenar desde cero.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec017",
+    "question": "¿Por qué se utilizan GPUs para entrenar modelos de aprendizaje profundo?",
+    "context": "Las GPUs (unidades de procesamiento gráfico) están diseñadas para realizar muchas operaciones en paralelo. El entrenamiento de redes neuronales implica grandes multiplicaciones de matrices, que las GPUs ejecutan mucho más rápido que las CPUs.",
+    "expected_answer": "Se usan GPUs porque ejecutan en paralelo las grandes multiplicaciones de matrices propias del entrenamiento de redes neuronales mucho más rápido que las CPUs.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec018",
+    "question": "¿Qué es el aprendizaje 'zero-shot' en modelos de lenguaje?",
+    "context": "El aprendizaje zero-shot ocurre cuando un modelo realiza una tarea para la que no recibió ejemplos específicos en el prompt, apoyándose únicamente en el conocimiento adquirido durante su preentrenamiento y en la instrucción dada.",
+    "expected_answer": "El aprendizaje zero-shot es cuando un modelo resuelve una tarea sin ejemplos en el prompt, basándose solo en su conocimiento previo y en la instrucción recibida.",
+    "category": "technical",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tec019",
+    "question": "¿Qué es LangChain y para qué se utiliza?",
+    "context": "LangChain es un framework de código abierto para desarrollar aplicaciones basadas en modelos de lenguaje. Proporciona componentes para construir cadenas (chains), gestionar prompts, conectar fuentes de datos y crear agentes que combinan LLM con herramientas externas.",
+    "expected_answer": "LangChain es un framework de código abierto para crear aplicaciones con LLM, ofreciendo componentes para cadenas, prompts, conexión de datos y agentes con herramientas externas.",
+    "category": "technical",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tec020",
+    "question": "¿Qué mide la métrica 'faithfulness' de RAGAS al evaluar una respuesta?",
+    "context": "RAGAS es un framework para evaluar sistemas RAG. La métrica de faithfulness (fidelidad) mide qué proporción de las afirmaciones de la respuesta generada pueden inferirse o están respaldadas por el contexto recuperado, penalizando la información no sustentada.",
+    "expected_answer": "La métrica faithfulness de RAGAS mide qué proporción de las afirmaciones de la respuesta están respaldadas por el contexto recuperado, penalizando la información no sustentada.",
+    "category": "technical",
+    "difficulty": "hard"
+  }
+]

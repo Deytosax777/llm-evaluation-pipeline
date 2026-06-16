@@ -1,0 +1,162 @@
+[
+  {
+    "id": "raz001",
+    "question": "Si todos los gatos son mamíferos y todos los mamíferos son animales, ¿todos los gatos son animales?",
+    "context": "Premisas de un silogismo: (1) Todos los gatos son mamíferos. (2) Todos los mamíferos son animales. La lógica transitiva permite encadenar ambas afirmaciones.",
+    "expected_answer": "Sí, por transitividad: si todos los gatos son mamíferos y todos los mamíferos son animales, entonces todos los gatos son animales.",
+    "category": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": "raz002",
+    "question": "¿Qué número continúa la secuencia 2, 4, 6, 8, ...?",
+    "context": "La secuencia 2, 4, 6, 8 está formada por números pares consecutivos, donde cada término aumenta en 2 respecto al anterior.",
+    "expected_answer": "El siguiente número es 10, ya que la secuencia avanza de dos en dos (números pares consecutivos).",
+    "category": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": "raz003",
+    "question": "Ana es más alta que Beto y Beto es más alto que Carlos. ¿Quién es el más bajo?",
+    "context": "Datos sobre estaturas: Ana es más alta que Beto, y Beto es más alto que Carlos. Esto establece un orden de mayor a menor altura.",
+    "expected_answer": "Carlos es el más bajo, porque Beto es más alto que Carlos y Ana es más alta que Beto.",
+    "category": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": "raz004",
+    "question": "Un tren viaja a una velocidad constante de 60 km/h durante 2 horas. ¿Qué distancia recorre?",
+    "context": "Para calcular la distancia se usa la fórmula distancia = velocidad x tiempo. El tren viaja a 60 km/h durante 2 horas.",
+    "expected_answer": "El tren recorre 120 km, resultado de multiplicar 60 km/h por 2 horas.",
+    "category": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": "raz005",
+    "question": "Si hoy es lunes, ¿qué día de la semana será dentro de 3 días?",
+    "context": "Los días de la semana se suceden en orden: lunes, martes, miércoles, jueves, viernes, sábado y domingo. Se parte del lunes y se cuentan 3 días hacia adelante.",
+    "expected_answer": "Será jueves, ya que tres días después del lunes son martes (1), miércoles (2) y jueves (3).",
+    "category": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": "raz006",
+    "question": "Hay 5 manzanas en una mesa y te llevas 2. ¿Cuántas manzanas tienes tú?",
+    "context": "Acertijo de interpretación: la pregunta no es cuántas quedan en la mesa, sino cuántas posee la persona que se las llevó. La persona toma 2 manzanas.",
+    "expected_answer": "Tienes 2 manzanas, porque son las que te llevaste, independientemente de cuántas queden en la mesa.",
+    "category": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": "raz007",
+    "question": "Un cuaderno y un lápiz cuestan 11 dólares en total. El cuaderno cuesta 10 dólares más que el lápiz. ¿Cuánto cuesta el lápiz?",
+    "context": "Planteamiento de ecuaciones: sea L el precio del lápiz y C el del cuaderno. C + L = 11 y C = L + 10. Sustituyendo: (L + 10) + L = 11, por lo que 2L = 1.",
+    "expected_answer": "El lápiz cuesta 0,50 dólares, ya que 2L = 1 implica L = 0,5; el cuaderno cuesta entonces 10,50 dólares.",
+    "category": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "id": "raz008",
+    "question": "Si 5 máquinas tardan 5 minutos en fabricar 5 piezas, ¿cuánto tardarán 100 máquinas en fabricar 100 piezas?",
+    "context": "Cada máquina fabrica 1 pieza en 5 minutos, ya que 5 máquinas hacen 5 piezas en 5 minutos. El ritmo por máquina es constante e independiente del número de máquinas.",
+    "expected_answer": "Tardarán 5 minutos, porque cada máquina fabrica una pieza en 5 minutos y 100 máquinas fabrican 100 piezas simultáneamente.",
+    "category": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "id": "raz009",
+    "question": "¿Es correcto concluir que todas las aves pueden volar?",
+    "context": "Aunque muchas aves vuelan, existen contraejemplos: los pingüinos y los avestruces son aves que no pueden volar. Un solo contraejemplo refuta una afirmación universal.",
+    "expected_answer": "No, no es correcto: existen aves como los pingüinos y los avestruces que no vuelan, y un contraejemplo refuta la afirmación universal.",
+    "category": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": "raz010",
+    "question": "Un nenúfar duplica su tamaño cada día y cubre todo el estanque en 48 días. ¿En qué día cubría la mitad del estanque?",
+    "context": "El nenúfar duplica su superficie a diario. Si el día 48 cubre el estanque completo, el día anterior cubría la mitad, porque al duplicarse pasó de la mitad al total.",
+    "expected_answer": "Cubría la mitad del estanque el día 47, ya que al duplicarse cada día pasó de la mitad al total justo en el último día.",
+    "category": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "id": "raz011",
+    "question": "María es la madre de Juan y Juan es el padre de Luis. ¿Qué parentesco tiene María con Luis?",
+    "context": "Relaciones familiares: María es madre de Juan; Juan es padre de Luis. Por tanto, María es de la generación anterior a Juan, que a su vez es padre de Luis.",
+    "expected_answer": "María es la abuela de Luis, porque es la madre del padre de Luis (Juan).",
+    "category": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": "raz012",
+    "question": "Sabemos que si llueve, el suelo se moja. El suelo está mojado. ¿Podemos afirmar con certeza que llovió?",
+    "context": "Razonamiento lógico sobre la falacia de afirmar el consecuente. El suelo puede mojarse por otras causas, como una manguera o un aspersor, no solo por la lluvia.",
+    "expected_answer": "No, no podemos afirmarlo con certeza: el suelo pudo mojarse por otras causas (una manguera o un aspersor); concluir que llovió sería afirmar el consecuente.",
+    "category": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "id": "raz013",
+    "question": "¿Cuál es la suma de los primeros cinco números enteros positivos?",
+    "context": "Los primeros cinco números enteros positivos son 1, 2, 3, 4 y 5. Su suma se obtiene sumándolos todos.",
+    "expected_answer": "La suma es 15, porque 1 + 2 + 3 + 4 + 5 = 15.",
+    "category": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": "raz014",
+    "question": "¿Cuántos meses del año tienen 28 días?",
+    "context": "Acertijo: aunque solo febrero tiene exactamente 28 días en años no bisiestos, todos los meses del año contienen al menos 28 días.",
+    "expected_answer": "Los 12 meses tienen 28 días, porque todos contienen al menos 28 días, no solo febrero.",
+    "category": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": "raz015",
+    "question": "Si miras hacia el norte y giras 90 grados a la derecha dos veces, ¿hacia qué punto cardinal quedas mirando?",
+    "context": "Partiendo del norte, un giro de 90 grados a la derecha lleva al este; un segundo giro de 90 grados a la derecha lleva al sur. Dos giros a la derecha equivalen a 180 grados.",
+    "expected_answer": "Quedas mirando hacia el sur, porque dos giros de 90 grados a la derecha equivalen a un giro de 180 grados desde el norte.",
+    "category": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": "raz016",
+    "question": "Una bolsa contiene 3 bolas rojas y 2 bolas azules. Si sacas una al azar, ¿cuál es la probabilidad de que sea roja?",
+    "context": "La bolsa tiene 5 bolas en total: 3 rojas y 2 azules. La probabilidad de un evento es el número de casos favorables dividido entre el número de casos posibles.",
+    "expected_answer": "La probabilidad es 3/5 (0,6 o 60%), porque hay 3 bolas rojas favorables de un total de 5 bolas posibles.",
+    "category": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": "raz017",
+    "question": "¿Qué número continúa la secuencia de Fibonacci 1, 1, 2, 3, 5, 8, ...?",
+    "context": "En la secuencia de Fibonacci cada término es la suma de los dos anteriores. Así, 1+1=2, 1+2=3, 2+3=5, 3+5=8 y el siguiente sería la suma de 5 y 8.",
+    "expected_answer": "El siguiente número es 13, ya que en Fibonacci cada término es la suma de los dos anteriores: 5 + 8 = 13.",
+    "category": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": "raz018",
+    "question": "Pedro tiene 40 años y su hijo tiene 10 años. ¿Cuántas veces la edad del hijo es la edad de Pedro actualmente?",
+    "context": "Comparación de edades: Pedro tiene 40 años y su hijo 10 años. Para saber cuántas veces mayor es, se divide la edad de Pedro entre la del hijo.",
+    "expected_answer": "La edad de Pedro es 4 veces la de su hijo, porque 40 dividido entre 10 es igual a 4.",
+    "category": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": "raz019",
+    "question": "Todos los estudiantes de la clase aprobaron el examen. Marta es estudiante de esa clase. ¿Aprobó Marta el examen?",
+    "context": "Premisas: (1) Todos los estudiantes de la clase aprobaron el examen. (2) Marta es estudiante de esa clase. Es un silogismo deductivo válido.",
+    "expected_answer": "Sí, Marta aprobó el examen, porque pertenece a la clase y todos los estudiantes de esa clase aprobaron.",
+    "category": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": "raz020",
+    "question": "Si un reloj marca las 3:00, ¿qué ángulo forman las manecillas de la hora y del minuto?",
+    "context": "En un reloj analógico la circunferencia tiene 360 grados divididos en 12 horas, por lo que cada hora equivale a 30 grados. A las 3:00 el minutero apunta al 12 y la manecilla de la hora al 3, separados por 3 posiciones horarias.",
+    "expected_answer": "Forman un ángulo de 90 grados, porque hay 3 posiciones horarias entre las manecillas y cada una equivale a 30 grados (3 x 30 = 90).",
+    "category": "reasoning",
+    "difficulty": "hard"
+  }
+]
